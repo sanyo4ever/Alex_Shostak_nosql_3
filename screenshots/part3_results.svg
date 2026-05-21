@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1166" viewBox="0 0 1280 1166">
+<rect width="100%" height="100%" fill="#0f172a"/>
+<rect x="24" y="24" width="1232" height="1118" rx="10" fill="#111827" stroke="#334155"/>
+<circle cx="52" cy="52" r="7" fill="#ef4444"/><circle cx="76" cy="52" r="7" fill="#f59e0b"/><circle cx="100" cy="52" r="7" fill="#22c55e"/>
+<text x="48" y="92" fill="#93c5fd" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="700">Part 3: Cypher query results</text>
+<text x="48" y="118" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400"></text>
+<text x="48" y="144" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">movieId, title, avgRating, ratingCount</text>
+<text x="48" y="170" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">50, &quot;Usual Suspects, The (1995)&quot;, 4.52, 1783</text>
+<text x="48" y="196" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">745, &quot;Close Shave, A (1995)&quot;, 4.52, 657</text>
+<text x="48" y="222" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">904, &quot;Rear Window (1954)&quot;, 4.48, 1050</text>
+<text x="48" y="248" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">1212, &quot;Third Man, The (1949)&quot;, 4.45, 480</text>
+<text x="48" y="274" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">2762, &quot;Sixth Sense, The (1999)&quot;, 4.41, 2459</text>
+<text x="48" y="300" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">908, &quot;North by Northwest (1959)&quot;, 4.38, 1315</text>
+<text x="48" y="326" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">593, &quot;Silence of the Lambs, The (1991)&quot;, 4.35, 2578</text>
+<text x="48" y="352" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">1252, &quot;Chinatown (1974)&quot;, 4.34, 1185</text>
+<text x="48" y="378" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">1267, &quot;Manchurian Candidate, The (1962)&quot;, 4.33, 765</text>
+<text x="48" y="404" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">2571, &quot;Matrix, The (1999)&quot;, 4.32, 2590</text>
+<text x="48" y="430" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">userId, gender, age, occupation, fiveStarCount</text>
+<text x="48" y="456" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">4277, &quot;M&quot;, 35, 16, 571</text>
+<text x="48" y="482" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">4169, &quot;M&quot;, 50, 0, 476</text>
+<text x="48" y="508" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">3032, &quot;M&quot;, 25, 0, 466</text>
+<text x="48" y="534" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">4448, &quot;M&quot;, 25, 14, 434</text>
+<text x="48" y="560" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">5100, &quot;M&quot;, 50, 6, 424</text>
+<text x="48" y="586" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">1680, &quot;M&quot;, 25, 20, 406</text>
+<text x="48" y="612" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">549, &quot;M&quot;, 25, 6, 402</text>
+<text x="48" y="638" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">2909, &quot;M&quot;, 25, 7, 396</text>
+<text x="48" y="664" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">3391, &quot;M&quot;, 18, 4, 387</text>
+<text x="48" y="690" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">1285, &quot;M&quot;, 35, 4, 377</text>
+<text x="48" y="716" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">movieId, title, user1Rating, user2Rating</text>
+<text x="48" y="742" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">3105, &quot;Awakenings (1990)&quot;, 5, 4</text>
+<text x="48" y="768" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">1246, &quot;Dead Poets Society (1989)&quot;, 4, 5</text>
+<text x="48" y="794" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">1962, &quot;Driving Miss Daisy (1989)&quot;, 4, 5</text>
+<text x="48" y="820" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">1193, &quot;One Flew Over the Cuckoo&#x27;s Nest (1975)&quot;, 5, 5</text>
+<text x="48" y="846" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">2028, &quot;Saving Private Ryan (1998)&quot;, 5, 4</text>
+<text x="48" y="872" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">1207, &quot;To Kill a Mockingbird (1962)&quot;, 4, 4</text>
+<text x="48" y="898" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">genre, avgRating, ratingCount</text>
+<text x="48" y="924" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;Film-Noir&quot;, 4.08, 18261</text>
+<text x="48" y="950" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;War&quot;, 3.89, 68527</text>
+<text x="48" y="976" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;Drama&quot;, 3.77, 354529</text>
+<text x="48" y="1002" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;Crime&quot;, 3.71, 79541</text>
+<text x="48" y="1028" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;Animation&quot;, 3.68, 43293</text>
+<text x="48" y="1054" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;Musical&quot;, 3.67, 41533</text>
+<text x="48" y="1080" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;Mystery&quot;, 3.67, 40178</text>
+<text x="48" y="1106" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;Western&quot;, 3.64, 20683</text>
+<text x="48" y="1132" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;Romance&quot;, 3.61, 147523</text>
+<text x="48" y="1158" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;Thriller&quot;, 3.57, 189680</text>
+</svg>

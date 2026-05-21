@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1166" viewBox="0 0 1280 1166">
+<rect width="100%" height="100%" fill="#0f172a"/>
+<rect x="24" y="24" width="1232" height="1118" rx="10" fill="#111827" stroke="#334155"/>
+<circle cx="52" cy="52" r="7" fill="#ef4444"/><circle cx="76" cy="52" r="7" fill="#f59e0b"/><circle cx="100" cy="52" r="7" fill="#22c55e"/>
+<text x="48" y="92" fill="#93c5fd" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="700">Part 5: GDS results</text>
+<text x="48" y="118" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400"></text>
+<text x="48" y="144" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">graphName, nodeCount, relationshipCount</text>
+<text x="48" y="170" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;movieGraph&quot;, 3883, 100000</text>
+<text x="48" y="196" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">movieId, title, pageRank</text>
+<text x="48" y="222" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">2858, &quot;American Beauty (1999)&quot;, 9.6588</text>
+<text x="48" y="248" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">260, &quot;Star Wars: Episode IV - A New Hope (1977)&quot;, 9.1363</text>
+<text x="48" y="274" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">1196, &quot;Star Wars: Episode V - The Empire Strikes Back (1980)&quot;, 9.1005</text>
+<text x="48" y="300" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">1198, &quot;Raiders of the Lost Ark (1981)&quot;, 7.9385</text>
+<text x="48" y="326" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">608, &quot;Fargo (1996)&quot;, 7.0317</text>
+<text x="48" y="352" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">593, &quot;Silence of the Lambs, The (1991)&quot;, 6.7142</text>
+<text x="48" y="378" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">858, &quot;Godfather, The (1972)&quot;, 6.314</text>
+<text x="48" y="404" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">318, &quot;Shawshank Redemption, The (1994)&quot;, 6.2948</text>
+<text x="48" y="430" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">2571, &quot;Matrix, The (1999)&quot;, 6.2876</text>
+<text x="48" y="456" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">2762, &quot;Sixth Sense, The (1999)&quot;, 6.2459</text>
+<text x="48" y="482" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">graphName</text>
+<text x="48" y="508" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;movieGraph&quot;</text>
+<text x="48" y="534" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">graphName, nodeCount, relationshipCount</text>
+<text x="48" y="560" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;userSimilarity&quot;, 6040, 100000</text>
+<text x="48" y="586" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">communityCount, modularity, ranLevels</text>
+<text x="48" y="612" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">4256, 0.2151, 2</text>
+<text x="48" y="638" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">communityId, size</text>
+<text x="48" y="664" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">5947, 509</text>
+<text x="48" y="690" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">2908, 492</text>
+<text x="48" y="716" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">1745, 346</text>
+<text x="48" y="742" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">4646, 236</text>
+<text x="48" y="768" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">4047, 206</text>
+<text x="48" y="794" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">6, 1</text>
+<text x="48" y="820" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">5, 1</text>
+<text x="48" y="846" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">2, 1</text>
+<text x="48" y="872" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">4, 1</text>
+<text x="48" y="898" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">8, 1</text>
+<text x="48" y="924" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">communityId, communitySize, topGenres</text>
+<text x="48" y="950" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">5947, 509, [{genre: &quot;Drama&quot;, count: 46986}, {genre: &quot;Comedy&quot;, count: 30755}, {genre: &quot;Thriller&quot;, count: 15495}]</text>
+<text x="48" y="976" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">2908, 492, [{genre: &quot;Comedy&quot;, count: 36240}, {genre: &quot;Action&quot;, count: 34351}, {genre: &quot;Drama&quot;, count: 33992}]</text>
+<text x="48" y="1002" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">1745, 346, [{genre: &quot;Drama&quot;, count: 21298}, {genre: &quot;Comedy&quot;, count: 17680}, {genre: &quot;Action&quot;, count: 14904}]</text>
+<text x="48" y="1028" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">4646, 236, [{genre: &quot;Drama&quot;, count: 26782}, {genre: &quot;Comedy&quot;, count: 19971}, {genre: &quot;Thriller&quot;, count: 9146}]</text>
+<text x="48" y="1054" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">4047, 206, [{genre: &quot;Comedy&quot;, count: 18318}, {genre: &quot;Drama&quot;, count: 15990}, {genre: &quot;Romance&quot;, count: 9752}]</text>
+<text x="48" y="1080" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">2, 1, [{genre: &quot;Adventure&quot;, count: 21}, {genre: &quot;Comedy&quot;, count: 19}, {genre: &quot;Action&quot;, count: 18}]</text>
+<text x="48" y="1106" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">4, 1, [{genre: &quot;Drama&quot;, count: 42}, {genre: &quot;Comedy&quot;, count: 29}, {genre: &quot;Thriller&quot;, count: 13}]</text>
+<text x="48" y="1132" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">5, 1, [{genre: &quot;Romance&quot;, count: 25}, {genre: &quot;Comedy&quot;, count: 21}, {genre: &quot;Musical&quot;, count: 16}]</text>
+<text x="48" y="1158" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">6, 1, [{genre: &quot;Action&quot;, count: 24}, {genre: &quot;Thriller&quot;, count: 14}, {genre: &quot;Sci-Fi&quot;, count: 9}]</text>
+</svg>

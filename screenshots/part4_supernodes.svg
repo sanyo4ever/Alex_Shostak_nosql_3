@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1166" viewBox="0 0 1280 1166">
+<rect width="100%" height="100%" fill="#0f172a"/>
+<rect x="24" y="24" width="1232" height="1118" rx="10" fill="#111827" stroke="#334155"/>
+<circle cx="52" cy="52" r="7" fill="#ef4444"/><circle cx="76" cy="52" r="7" fill="#f59e0b"/><circle cx="100" cy="52" r="7" fill="#22c55e"/>
+<text x="48" y="92" fill="#93c5fd" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="700">Part 4: Supernodes</text>
+<text x="48" y="118" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400"></text>
+<text x="48" y="144" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">labels, node, degree</text>
+<text x="48" y="170" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">[&quot;Movie&quot;], &quot;American Beauty (1999)&quot;, 3430</text>
+<text x="48" y="196" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">[&quot;Movie&quot;], &quot;Star Wars: Episode V - The Empire Strikes Back (1980)&quot;, 2995</text>
+<text x="48" y="222" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">[&quot;Movie&quot;], &quot;Star Wars: Episode IV - A New Hope (1977)&quot;, 2995</text>
+<text x="48" y="248" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">[&quot;Movie&quot;], &quot;Star Wars: Episode VI - Return of the Jedi (1983)&quot;, 2888</text>
+<text x="48" y="274" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">[&quot;Movie&quot;], &quot;Jurassic Park (1993)&quot;, 2675</text>
+<text x="48" y="300" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">[&quot;Movie&quot;], &quot;Saving Private Ryan (1998)&quot;, 2656</text>
+<text x="48" y="326" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">[&quot;Movie&quot;], &quot;Terminator 2: Judgment Day (1991)&quot;, 2652</text>
+<text x="48" y="352" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">[&quot;Movie&quot;], &quot;Matrix, The (1999)&quot;, 2593</text>
+<text x="48" y="378" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">[&quot;Movie&quot;], &quot;Back to the Future (1985)&quot;, 2585</text>
+<text x="48" y="404" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">[&quot;Movie&quot;], &quot;Silence of the Lambs, The (1991)&quot;, 2580</text>
+<text x="48" y="430" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">[&quot;Movie&quot;], &quot;Men in Black (1997)&quot;, 2542</text>
+<text x="48" y="456" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">[&quot;Movie&quot;], &quot;Fargo (1996)&quot;, 2516</text>
+<text x="48" y="482" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">[&quot;Movie&quot;], &quot;Raiders of the Lost Ark (1981)&quot;, 2516</text>
+<text x="48" y="508" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">[&quot;Movie&quot;], &quot;Sixth Sense, The (1999)&quot;, 2460</text>
+<text x="48" y="534" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">[&quot;Movie&quot;], &quot;Braveheart (1995)&quot;, 2446</text>
+<text x="48" y="560" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">[&quot;Movie&quot;], &quot;Shakespeare in Love (1998)&quot;, 2371</text>
+<text x="48" y="586" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">[&quot;Movie&quot;], &quot;Princess Bride, The (1987)&quot;, 2322</text>
+<text x="48" y="612" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">[&quot;User&quot;], &quot;User 4169&quot;, 2314</text>
+<text x="48" y="638" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">[&quot;Movie&quot;], &quot;Schindler&#x27;s List (1993)&quot;, 2306</text>
+<text x="48" y="664" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">[&quot;Movie&quot;], &quot;L.A. Confidential (1997)&quot;, 2292</text>
+<text x="48" y="690" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">genre, movieCount</text>
+<text x="48" y="716" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;Drama&quot;, 1603</text>
+<text x="48" y="742" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;Comedy&quot;, 1200</text>
+<text x="48" y="768" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;Action&quot;, 503</text>
+<text x="48" y="794" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;Thriller&quot;, 492</text>
+<text x="48" y="820" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;Romance&quot;, 471</text>
+<text x="48" y="846" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;Horror&quot;, 343</text>
+<text x="48" y="872" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;Adventure&quot;, 283</text>
+<text x="48" y="898" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;Sci-Fi&quot;, 276</text>
+<text x="48" y="924" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;Children&#x27;s&quot;, 251</text>
+<text x="48" y="950" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;Crime&quot;, 211</text>
+<text x="48" y="976" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;War&quot;, 143</text>
+<text x="48" y="1002" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;Documentary&quot;, 127</text>
+<text x="48" y="1028" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;Musical&quot;, 114</text>
+<text x="48" y="1054" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;Mystery&quot;, 106</text>
+<text x="48" y="1080" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;Animation&quot;, 105</text>
+<text x="48" y="1106" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;Fantasy&quot;, 68</text>
+<text x="48" y="1132" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;Western&quot;, 68</text>
+<text x="48" y="1158" fill="#e5e7eb" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="400">&quot;Film-Noir&quot;, 44</text>
+</svg>
